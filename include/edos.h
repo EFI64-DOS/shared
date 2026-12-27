@@ -7,6 +7,7 @@
 #define EDOS_FLAG_NEEDS_FPU (1 << 1)
 #define EDOS_FLAG_CONSOLE   (1 << 2)
 #define EDOS_FLAG_OS_API    (1 << 3) /* R8 supplies OsApi to Newlib _start */
+#define EDOS_FLAG_SPLIT (1 << 4) /* reserved holds page-aligned end of RX */
 #define EDOS_MAX_IMAGE (64u << 20)
 #define EDOS_MAX_STACK (8u << 20)
 #pragma pack(push, 1)
