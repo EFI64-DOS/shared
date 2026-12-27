@@ -1,0 +1,10 @@
+#pragma once
+
+// Starts at the former zero-filled Reserved field (offset 124).
+// A zero count keeps older handoffs compatible.
+#define BOOT_LINES 4
+#define BOOT_LINE_SIZE 128
+typedef struct {
+    unsigned count;
+    char line[BOOT_LINES][BOOT_LINE_SIZE];
+} BootCommands;
