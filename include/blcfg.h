@@ -4,7 +4,7 @@
 // The caller supplies a NUL-terminated buffer with no embedded NULs.
 #define CONFIG_LIMIT 4096
 #define PATH_CAP 256
-#define DEFAULT_KERNEL "/EFI/BOOT/KERNEL.EXE"
+#define DEFAULT_KERNEL "/KERNEL.EXE"
 #define KERNEL_LIMIT (32u * 1024 * 1024)
 
 static int consume(const char **cursor, const char *token) {
