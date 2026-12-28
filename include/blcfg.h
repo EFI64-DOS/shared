@@ -119,6 +119,7 @@ static int parseConfig(const char *p, unsigned length, BootMenu *menu) {
     return !*p;
 }
 
+#ifndef BLCFG_PARSER_ONLY
 enum { MENU_UP = 256, MENU_DOWN };
 static void menuClear(void);
 static void menuPrint(const char *s);
@@ -155,3 +156,5 @@ static const char *selectKernel(const BootMenu *menu, BootCommands *startup) {
             startup->line[i][j] = entry->commands.line[i][j];
     return *entry->kernel ? entry->kernel : menu->kernel;
 }
+
+#endif // BLCFG_PARSER_ONLY
