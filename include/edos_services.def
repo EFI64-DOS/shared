@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 /* EDOS v1 service ordinals. Append only. */
 EDOS_SERVICE(printf)
 EDOS_SERVICE(snprintf)
