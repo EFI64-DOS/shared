@@ -1,6 +1,6 @@
 # EFI64-DOS Shared boot interfaces
 
-Contains the [boot handoff](include/bootinfo.h), [menu parser](include/blcfg.h) and [serial driver](src/serial.c). Rebuild the loaders and kernel together when changing the handoff layout.
+Contains the [boot handoff](include/bootinfo.h) and [menu parser](include/blcfg.h). The serial driver lives in `drivers/sys/dev/uart`. Rebuild the loaders and kernel together when changing the handoff layout.
 
 ## Workspace build
 
