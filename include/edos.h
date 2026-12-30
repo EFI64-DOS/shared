@@ -10,12 +10,14 @@
 #define EDOS_FLAG_OS_API    (1 << 3) /* R8 supplies OsApi to Newlib _start */
 #define EDOS_FLAG_SPLIT (1 << 4) /* reserved holds page-aligned end of RX */
 #define EDOS_FLAG_DYNAMIC (1 << 5)
+#define EDOS_FLAG_DRIVER (1 << 7)
 #define EDOS_FLAG_LIBRARY (1 << 6)
 #define EDOS_DYN_MAGIC 0x314c4445u /* EDL1, follows DIR64 sites */
 #define EDOS_IMPORT_ADDR64 1
 #define EDOS_IMPORT_PC32 2
-#define EDOS_MAX_IMAGE (64u << 20)
-#define EDOS_MAX_STACK (8u << 20)
+/* Keep the executable and its imports within signed PC32 reach. */
+#define EDOS_MAX_IMAGE ((1u << 31) - (4u << 20))
+#define EDOS_MAX_STACK (256u << 20)
 #pragma pack(push, 1)
 typedef struct {
     uint32_t magic;
